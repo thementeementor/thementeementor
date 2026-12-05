@@ -347,7 +347,7 @@ function render(){
 }
 function label(c){return ({chapter:'Chapter-wise PDF',grand:'NEET Grand Test',series:'Test Series',book:'Biology Book',answer:'Answer Key / Solution'})[c]||'Study Resource'}
 function escapeHtml(s){return String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]))}
-function safeUrl(s){try{const u=new URL(s,location.href);return ['https:'].includes(u.protocol)?u.href:'#'}catch{return '#'}}
+function safeUrl(s){try{const u=new URL(s,location.href);if(u.protocol==='https:')return u.href;if(u.protocol==='http:'&&['localhost','127.0.0.1'].includes(u.hostname))return u.href;return '#'}catch{return '#'}}
 
 let searchTimer;
 search.addEventListener('input',()=>{
