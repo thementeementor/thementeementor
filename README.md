@@ -1,23 +1,24 @@
-# Hi there 👋
-Welcome to my GitHub profile! I'm [Your Name], a passionate developer who loves to create and contribute to open-source projects
-## About Me
-- 🔭 I’m currently working on [Project Name]
-- 🌱 I’m currently learning [Technology/Skill]
-- 👯 I’m looking to collaborate on [Project/Technology]
-- 🤔 I’m looking for help with [Issue/Project]
-- 💬 Ask me about [Topic/Technology]
-- 📫 How to reach me: [Email/LinkedIn/Twitter]
-- ⚡ Fun fact: [Interesting Fact About You]
-## GitHub Stats
-![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=radical)
-## Top Languages
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=yourusername&layout=compact&theme=radical)
-## Recent Activity
-<!--START_SECTION:activity-->
-<!--END_SECTION:activity-->
-## Connect with Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/yourprofile)
-[![Twitter](https://img.shields.io/badge/Twitter-blue?style=flat&logo=twitter)](https://twitter.com/yourprofile)
-[![Email](https://img.shields.io/badge/Email-blue?style=flat&logo=gmail)](mailto:youremail@example.com)
-## Visitor Count
-![Visitor Count](https://profile-counter.glitch.me/yourusername/count.svg)
+# Concept 2 Rank
+
+### NEET Biology learning with Venkatesh Sir
+
+**Understand Biology. Earn Your Rank.**
+
+Concept 2 Rank is a learning hub for focused NEET Biology preparation, guided by **Venkatesh K**, Senior Zoology Faculty and NEET Biology Mentor with **13+ years of teaching experience**.
+
+The teaching approach focuses on conceptual understanding, NCERT alignment, exam-oriented preparation, and purposeful practice—helping students learn Biology systematically rather than relying on memorization alone.
+
+## Student Resources
+
+- **Chapter-wise PDFs:** Notes, revision sheets, and important Biology concepts
+- **NEET Grand Tests:** [Practice full-syllabus papers](https://drive.google.com/drive/folders/1mfIgORBZ4E43mkZUuOoG5wOa6MeK-_BD)
+- **Biology Books:** [Browse the shared book library](https://drive.google.com/drive/folders/1_d7HKPDSGAQYlEIbv9c8v8xuD3H1O5vB)
+- **Chapter-wise MCQs and Test Series:** Practice, review answer keys, and build consistency
+
+## Prepare with a Clear Plan
+
+Practice regularly, analyze your performance, identify areas to improve, and revise key concepts. Every test is a step toward improving your accuracy and exam readiness.
+
+## About the Website
+
+The website is designed to bring NEET Biology learning and study resources together in one place. The PDF library will display resources as links are added. Please respect the copyright and sharing permissions of all study materials.
